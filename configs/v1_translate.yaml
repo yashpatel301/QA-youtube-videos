@@ -1,0 +1,8 @@
+name: v1_translate
+embedding_model: BAAI/bge-m3
+llm_model: groq/openai/gpt-oss-120b
+aux_model: groq/openai/gpt-oss-20b
+translate_question: true
+chunker: time60_o15
+top_k: 5
+refusal_threshold: 0.40

@@ -1,0 +1,8 @@
+# Offline config used by the test suite: no API keys, deterministic fake models.
+name: test_fake
+embedding_model: fake
+llm_model: fake
+translate_question: false
+chunker: time60_o15
+top_k: 5
+refusal_threshold: 0.05

@@ -1,14 +1,30 @@
-langchain
-langchain-core
-langchain-community
-langchain_groq
-langgraph
-pydantic
-python-dotenv
-streamlit
-youtube-transcript-api
-deep-translator
-langchain-text-splitters
-openai
-langchain-openai
-faiss-cpu
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+pydantic-settings==2.7.1
+PyYAML==6.0.2
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.3
+requests==2.32.3
+
+# Ingest / NLP
+youtube-transcript-api>=1.2,<2
+openai>=1.58,<2
+yt-dlp>=2025.12.8          # YouTube search for Discover (no API key)
+lingua-language-detector==2.0.2
+
+# UI + analysis
+streamlit==1.41.1
+altair==5.5.0
+numpy==2.2.1
+pandas==2.2.3
+
+# Dev
+pytest==8.3.4
+httpx==0.28.1
+ruff==0.8.4
+
+# Local embeddings (BAAI/bge-m3). torch is installed CPU-only by the Dockerfile first.
+sentence-transformers>=3.3,<4

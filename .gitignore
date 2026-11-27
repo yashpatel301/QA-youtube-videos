@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+faiss_index/
+exports/*
+!exports/.gitkeep
+eval/questions_draft.jsonl
+.DS_Store
